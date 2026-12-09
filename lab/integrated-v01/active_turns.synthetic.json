@@ -1,0 +1,61 @@
+{
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "active_turns": {
+    "DIRECCION": {
+      "flag": "RECHECK_REQUIRED",
+      "tasks": [],
+      "state_hash": "1a14dc04a8041cf5486cc5ff68158475eeaa701993ce67a3951b8fc2408e78f2",
+      "comparison": "UNKNOWN",
+      "maySkip": false,
+      "authority": "NONE"
+    },
+    "CODEXJAV": {
+      "flag": "OBSERVED_TASK",
+      "tasks": [
+        {
+          "correlation_id": "LAB-B",
+          "state": "READY_FOR_DEV",
+          "state_hash": "ef15d69dae9c99e2a2978eb4d2820653ede1ae4ef0e91f3e8dba7acc4ee78946",
+          "last_event_id": "EV-9"
+        }
+      ],
+      "state_hash": "b7e5086d0bab0afc70bf742b5170b559b821f273070d7dd4d9fbd0ceff71d287",
+      "comparison": "UNKNOWN",
+      "maySkip": false,
+      "authority": "NONE"
+    },
+    "DOTJAV": {
+      "flag": "OBSERVED_TASK",
+      "tasks": [
+        {
+          "correlation_id": "LAB-A",
+          "state": "READY_FOR_VERIFY",
+          "state_hash": "df429d495b0acbe7255b0b6ad3c10b79f065d44509eb25d60a2d6f1f6a3a34f2",
+          "last_event_id": "EV-2"
+        }
+      ],
+      "state_hash": "06cbec8587f21af4786e3ca397f4abd61e4b597904d3a547804fbd82fe7bc801",
+      "comparison": "UNKNOWN",
+      "maySkip": false,
+      "authority": "NONE"
+    },
+    "DOTJOS": {
+      "flag": "RECHECK_REQUIRED",
+      "tasks": [],
+      "state_hash": "075549c8e3e7d4c4e1dac5c8ae4eed30b5cb72b5cbc84d7744aed0d246fc8fb6",
+      "comparison": "UNKNOWN",
+      "maySkip": false,
+      "authority": "NONE"
+    },
+    "ALMACEN_CENTRAL": {
+      "flag": "RECHECK_REQUIRED",
+      "tasks": [],
+      "state_hash": "0fb741c29b93da06a9db32667b43876720f61329cfdcbd5eeddd069684db4981",
+      "comparison": "UNKNOWN",
+      "maySkip": false,
+      "authority": "NONE"
+    }
+  }
+}
