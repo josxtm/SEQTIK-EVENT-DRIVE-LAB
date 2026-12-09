@@ -1,0 +1,93 @@
+{
+  "tests": [
+    {
+      "name": "initialize explicitly",
+      "pass": true
+    },
+    {
+      "name": "advance actual engine prefix",
+      "pass": true
+    },
+    {
+      "name": "same source no revision",
+      "pass": true
+    },
+    {
+      "name": "rollback source rejected",
+      "pass": true
+    },
+    {
+      "name": "stale floor rejected",
+      "pass": true
+    },
+    {
+      "name": "missing current blocked",
+      "pass": true
+    },
+    {
+      "name": "no reinitialize",
+      "pass": true
+    },
+    {
+      "name": "changed body blocked",
+      "pass": true
+    },
+    {
+      "name": "missing earlier record blocked",
+      "pass": true
+    },
+    {
+      "name": "unstable snapshot blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete blocked",
+      "pass": true
+    },
+    {
+      "name": "production blocked",
+      "pass": true
+    },
+    {
+      "name": "tampered digest blocked",
+      "pass": true
+    },
+    {
+      "name": "self-rehashed altered payload rejected",
+      "pass": true
+    },
+    {
+      "name": "same source reordered",
+      "pass": true
+    },
+    {
+      "name": "plan changed requires review",
+      "pass": true
+    },
+    {
+      "name": "known joint rollback risk",
+      "pass": true
+    },
+    {
+      "name": "all outputs inert",
+      "pass": true
+    }
+  ],
+  "regression": 93,
+  "engineBlob": "b67234a535c17f3567c1372818cc2286615f4cdd",
+  "revision1": {
+    "revision": 1,
+    "digest": "4255249692174aa0250c7867e6b184fa1a074d613ea3e55a878f159f5c67d0fd"
+  },
+  "revision2": {
+    "revision": 2,
+    "digest": "618b67e7eb9c56cdd7094f8a8574ae139a1c6940b314719870793161c87c7edb",
+    "parent": "4255249692174aa0250c7867e6b184fa1a074d613ea3e55a878f159f5c67d0fd"
+  },
+  "limits": [
+    "Synthetic full replay; independently trusted floor supplied by caller, joint rollback remains possible.",
+    "No network or writes in pure module. No source pagination proof or identity assurance.",
+    "Fresh full source and prefix replay are required; this is not reduced GitHub API workload.",
+    "No actual scheduled-task suppression or model invocation."
+  ]
+}
