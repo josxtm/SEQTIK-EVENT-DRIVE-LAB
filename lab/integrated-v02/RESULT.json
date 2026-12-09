@@ -1,0 +1,487 @@
+{
+  "schema": "zero-engine-audit-v02",
+  "originalBlob": "b67234a535c17f3567c1372818cc2286615f4cdd",
+  "newBlob": "e8ce5cf540e1fac040f43bfad69680aeb75b8ed1",
+  "regressions": [
+    {
+      "name": "initial observation",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "unchanged",
+      "pass": true
+    },
+    {
+      "name": "added ref",
+      "pass": true
+    },
+    {
+      "name": "ordering",
+      "pass": true
+    },
+    {
+      "name": "edit same timestamp",
+      "pass": true
+    },
+    {
+      "name": "unstable",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "wrong scope",
+      "pass": true
+    },
+    {
+      "name": "incomplete",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "logical collision",
+      "pass": true
+    },
+    {
+      "name": "actor regression",
+      "pass": true
+    },
+    {
+      "name": "unrecognized author observation",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "pass": true
+    },
+    {
+      "name": "corrupt cursor",
+      "pass": true
+    },
+    {
+      "name": "unknown message",
+      "pass": true
+    },
+    {
+      "name": "timestamp rollback",
+      "pass": true
+    },
+    {
+      "name": "verified no work",
+      "expected": "ECO_CANDIDATE",
+      "actual": "ECO_CANDIDATE",
+      "pass": true
+    },
+    {
+      "name": "no checks",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "new source",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "changed source inconsistent",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "review required",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "collision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "production",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "authority",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "dispatch",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "critical",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "uncertain write",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "invalid state",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing sourceFresh",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing paginationVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing planVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing roleDependenciesVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing evidenceVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing priorReviewsReconciled",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noWorkDue",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUnresolvedDecision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUncertainWrite",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noActiveConflict",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "six transitions observed",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "archive not acceptance",
+      "pass": true
+    },
+    {
+      "name": "legacy not silently ignored",
+      "pass": true
+    },
+    {
+      "name": "header must begin",
+      "pass": true
+    },
+    {
+      "name": "duplicate header",
+      "pass": true
+    },
+    {
+      "name": "duplicate JSON key",
+      "pass": true
+    },
+    {
+      "name": "unknown field",
+      "pass": true
+    },
+    {
+      "name": "boolean hop",
+      "pass": true
+    },
+    {
+      "name": "abbreviated SHA",
+      "pass": true
+    },
+    {
+      "name": "path traversal",
+      "pass": true
+    },
+    {
+      "name": "wrong repo",
+      "pass": true
+    },
+    {
+      "name": "bot",
+      "pass": true
+    },
+    {
+      "name": "wrong actor",
+      "pass": true
+    },
+    {
+      "name": "edited",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "exact event replay",
+      "pass": true
+    },
+    {
+      "name": "same id altered content",
+      "pass": true
+    },
+    {
+      "name": "competing same hop",
+      "pass": true
+    },
+    {
+      "name": "out of turn",
+      "pass": true
+    },
+    {
+      "name": "unauthorized correlation",
+      "pass": true
+    },
+    {
+      "name": "invalid transition",
+      "pass": true
+    },
+    {
+      "name": "block observes only",
+      "pass": true
+    },
+    {
+      "name": "blocked no automatic resume",
+      "pass": true
+    },
+    {
+      "name": "passive no advance",
+      "pass": true
+    },
+    {
+      "name": "terminal",
+      "pass": true
+    },
+    {
+      "name": "parallel correlations",
+      "pass": true
+    },
+    {
+      "name": "fixed budget",
+      "pass": true
+    },
+    {
+      "name": "production scope blocked",
+      "pass": true
+    },
+    {
+      "name": "initial integrated observation",
+      "pass": true
+    },
+    {
+      "name": "delta from previous cursor",
+      "pass": true
+    },
+    {
+      "name": "former recipient must recheck",
+      "pass": true
+    },
+    {
+      "name": "same hash never suppresses run",
+      "pass": true
+    },
+    {
+      "name": "new hash invalidates previous view",
+      "pass": true
+    },
+    {
+      "name": "invalid previous hash unknown",
+      "pass": true
+    },
+    {
+      "name": "independent concurrent task flags",
+      "pass": true
+    },
+    {
+      "name": "exact repeat observation",
+      "pass": true
+    },
+    {
+      "name": "conflict clears advisory flags",
+      "pass": true
+    },
+    {
+      "name": "legacy cannot silently skip",
+      "pass": true
+    },
+    {
+      "name": "missing previous record",
+      "pass": true
+    },
+    {
+      "name": "unstable snapshots",
+      "pass": true
+    },
+    {
+      "name": "reordered input stable",
+      "pass": true
+    },
+    {
+      "name": "production scope blocked",
+      "pass": true
+    },
+    {
+      "name": "real inputs not admitted",
+      "pass": true
+    },
+    {
+      "name": "wrong scope ID blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete input blocked",
+      "pass": true
+    },
+    {
+      "name": "physical ID duplicate blocked",
+      "pass": true
+    },
+    {
+      "name": "block requires review",
+      "pass": true
+    },
+    {
+      "name": "closed still not accepted",
+      "pass": true
+    },
+    {
+      "name": "empty state not evidence of no work",
+      "pass": true
+    },
+    {
+      "name": "artifacts not verified by hashes alone",
+      "pass": true
+    },
+    {
+      "name": "no execution authority",
+      "pass": true
+    }
+  ],
+  "adversarial": [
+    {
+      "name": "future 299s rejected",
+      "pass": true
+    },
+    {
+      "name": "future 5s accepted",
+      "pass": true
+    },
+    {
+      "name": "future 6s rejected",
+      "pass": true
+    },
+    {
+      "name": "past 300s accepted",
+      "pass": true
+    },
+    {
+      "name": "past 301s rejected",
+      "pass": true
+    },
+    {
+      "name": "offset rejected early",
+      "pass": true
+    },
+    {
+      "name": "invalid UTC rejected",
+      "pass": true
+    },
+    {
+      "name": "inverted ID chronology rejected",
+      "pass": true
+    },
+    {
+      "name": "same second uses ID order",
+      "pass": true
+    },
+    {
+      "name": "ECO assertions explicitly unverified",
+      "pass": true
+    },
+    {
+      "name": "integrated ECO remains ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "unchanged valid fixture output",
+      "pass": true
+    },
+    {
+      "name": "SHA known vector",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Five seconds of future drift allowed; 300 seconds past. Policy choice not a time-synchronization guarantee.",
+    "ID ordering with nondecreasing creation times is deliberately strict; unexpected source chronology requires review.",
+    "ECO direct caller assertions remain unauthenticated, always advisory; integration passes no assertions.",
+    "Common SHA and canonical helpers consolidated; inert flags remain explicit at trust boundaries.",
+    "Rollback joint with forged trust reference, source completeness and role identity unresolved.",
+    "No production state migration or writes, no workflows, dispatch or changes to agents."
+  ]
+}
