@@ -1,0 +1,27 @@
+{
+  "schema": "zero-eco-input-volume-study-v01",
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "metrics": {
+    "sourceCount": 72,
+    "planBlob": "b2150239b154f82af0f00cd80467b42759ff769c",
+    "selectedCount": 9,
+    "fullBytes": 146549,
+    "selectedBytes": 49318,
+    "reductionPercent": 66.35,
+    "fullPlanBytes": 35559,
+    "selectedCommentsBytes": 13759,
+    "fullCommentsBytes": 110990,
+    "stableDoubleRead": true,
+    "tailId": 7567159789,
+    "selection": "curated retrospective F03 contract/GO/review references, NOT a complete current task view"
+  },
+  "limitations": [
+    "Both full reads actually performed; no API-call reduction measured.",
+    "Selection manually curated for a historical F03 review case; later messages may be relevant and are not represented. Not a complete task decision.",
+    "Retained full current plan to avoid artificial plan truncation; not a historical snapshot.",
+    "No token, credit, wall-time or quota savings measured.",
+    "No production bodies copied to lab. Source pagination completeness not independently established."
+  ]
+}
