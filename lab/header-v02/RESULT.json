@@ -1,0 +1,187 @@
+{
+  "schema": "zero-header-lab-v2",
+  "tests": [
+    {
+      "name": "six transitions observed",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "archive not acceptance",
+      "pass": true
+    },
+    {
+      "name": "legacy not silently ignored",
+      "pass": true
+    },
+    {
+      "name": "header must begin",
+      "pass": true
+    },
+    {
+      "name": "duplicate header",
+      "pass": true
+    },
+    {
+      "name": "duplicate JSON key",
+      "pass": true
+    },
+    {
+      "name": "unknown field",
+      "pass": true
+    },
+    {
+      "name": "boolean hop",
+      "pass": true
+    },
+    {
+      "name": "abbreviated SHA",
+      "pass": true
+    },
+    {
+      "name": "path traversal",
+      "pass": true
+    },
+    {
+      "name": "wrong repo",
+      "pass": true
+    },
+    {
+      "name": "bot",
+      "pass": true
+    },
+    {
+      "name": "wrong actor",
+      "pass": true
+    },
+    {
+      "name": "edited",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "exact event replay",
+      "pass": true
+    },
+    {
+      "name": "same id altered content",
+      "pass": true
+    },
+    {
+      "name": "competing same hop",
+      "pass": true
+    },
+    {
+      "name": "out of turn",
+      "pass": true
+    },
+    {
+      "name": "unauthorized correlation",
+      "pass": true
+    },
+    {
+      "name": "invalid transition",
+      "pass": true
+    },
+    {
+      "name": "block observes only",
+      "pass": true
+    },
+    {
+      "name": "blocked no automatic resume",
+      "pass": true
+    },
+    {
+      "name": "passive no advance",
+      "pass": true
+    },
+    {
+      "name": "terminal",
+      "pass": true
+    },
+    {
+      "name": "parallel correlations",
+      "pass": true
+    },
+    {
+      "name": "fixed budget",
+      "pass": true
+    },
+    {
+      "name": "production scope blocked",
+      "pass": true
+    }
+  ],
+  "example": {
+    "status": "OBSERVATION_ONLY",
+    "reason": "NO_EXECUTION_AUTHORITY",
+    "scope": "LAB_REPLAY",
+    "authority": "NONE",
+    "dispatch": false,
+    "decisions": [
+      {
+        "commentId": 1,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      },
+      {
+        "commentId": 2,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      },
+      {
+        "commentId": 3,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      },
+      {
+        "commentId": 4,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      },
+      {
+        "commentId": 5,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      },
+      {
+        "commentId": 6,
+        "decision": "TRANSITION_OBSERVED",
+        "reason": "ADVISORY_ONLY"
+      }
+    ],
+    "tasks": [
+      {
+        "correlation_id": "LAB-A",
+        "state": "CLOSED_OBSERVED",
+        "next": "DIRECCION",
+        "hop": 6,
+        "last": "EV-6",
+        "artifact": {
+          "commit_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "evidence_path": "lab/synthetic.txt",
+          "payload_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "repo": "josxtm/SEQTIK-EVENT-DRIVE-LAB"
+        },
+        "evidenceVerified": false,
+        "roleIdentityVerified": false
+      }
+    ],
+    "labelsWritable": false,
+    "skipScheduledRun": false
+  },
+  "limitations": [
+    "Canonical single-line JSON is a lab design decision, not a deployed SYNC schema; pretty JSON from Gemini is intentionally rejected.",
+    "Synthetic account IDs, not real role credentials.",
+    "Artifact SHA fields checked for syntax and scope only; actual content hash not verified.",
+    "Replay receives input order and has no independent pagination, persistence, transaction, or trusted completeness proof.",
+    "A conflict blocks the advisory output globally but retained task views are diagnostic only. No exactly-once or role identity assurance.",
+    "No lease reassignments, label writes, workflow installation or changes to SYNC."
+  ]
+}
