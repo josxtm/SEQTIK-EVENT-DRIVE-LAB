@@ -1,0 +1,11 @@
+{
+  "schema": "zero-rc1-receipt-v1",
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "engineBlob": "e8ce5cf540e1fac040f43bfad69680aeb75b8ed1",
+  "gitFirstBlob": "213d533d01762bf1f0475732aa13f88f876a5045",
+  "revision": 2,
+  "digest": "6c1d9ced974f991f16d6ccb44e2121f702a052f2ee7849afde90a64f1de41a1d",
+  "sourceCount": 3
+}
