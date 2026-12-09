@@ -1,0 +1,71 @@
+name: ZERO Z04 - Manual smoke v0.9
+on:
+  workflow_dispatch:
+permissions:
+  issues: read
+jobs:
+  observe:
+    if: ${{ github.repository == 'josxtm/SEQTIK-EVENT-DRIVE-LAB' && github.repository_id == '1490474731' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.actor_id == '5718144' && github.event.sender.id == 5718144 && github.run_number == '1' && github.run_attempt == '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Observe isolated issue once
+        shell: bash
+        env:
+          ZERO_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PYTHON'
+          import hashlib,json,os,re,sys,time
+          from datetime import datetime,timezone
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          REPO='josxtm/SEQTIK-EVENT-DRIVE-LAB'
+          RID=1490474731
+          IID=6906338941
+          ACTOR=5718144
+          class Block(Exception): pass
+          def need(ok,reason):
+              if not ok: raise Block(reason)
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): raise Block('REDIRECT')
+          def scope(env,event):
+              need(env.get('GITHUB_REPOSITORY')==REPO and env.get('GITHUB_REPOSITORY_ID')==str(RID),'REPO')
+              need(env.get('GITHUB_REF')=='refs/heads/main' and env.get('GITHUB_EVENT_NAME')=='workflow_dispatch','EVENT')
+              need(env.get('GITHUB_ACTOR_ID')==str(ACTOR) and env.get('GITHUB_RUN_NUMBER')=='1' and env.get('GITHUB_RUN_ATTEMPT')=='1','ACTOR_OR_RUN')
+              r=event.get('repository',{}); s=event.get('sender',{})
+              need(r.get('id')==RID and r.get('full_name')==REPO and r.get('default_branch')=='main' and s.get('id')==ACTOR,'PAYLOAD')
+          def get(path,token):
+              need(path in ('/issues/1','/issues/1/comments?per_page=100&page=1'),'PATH')
+              need(bool(token),'TOKEN')
+              q=Request('https://api.github.com/repos/'+REPO+path,headers={'Accept':'application/vnd.github+json','Authorization':'Bearer '+token,'X-GitHub-Api-Version':'2022-11-28','User-Agent':'zero-lab-smoke'},method='GET')
+              with build_opener(NoRedirect()).open(q,timeout=12) as res:
+                  need(res.status==200 and 'rel="next"' not in res.headers.get('Link',''),'HTTP_OR_PAGINATION')
+                  raw=res.read(4194305);need(len(raw)<=4194304,'SIZE')
+                  return json.loads(raw)
+          def snapshot(read):
+              i=read('/issues/1'); n=i.get('comments')
+              need(i.get('id')==IID and i.get('number')==1 and i.get('state')=='open' and 'pull_request' not in i,'ISSUE')
+              need(type(n) is int and 0<=n<=60,'COUNT')
+              rows=read('/issues/1/comments?per_page=100&page=1')
+              need(isinstance(rows,list) and len(rows)==n,'COUNT_MISMATCH')
+              out={}
+              for c in rows:
+                  cid=c.get('id'); u=(c.get('user') or {}).get('id'); v=c.get('updated_at'); b=c.get('body')
+                  need(type(cid) is int and cid>0 and cid not in out and type(u) is int and u>0 and isinstance(v,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',v) and isinstance(b,str) and len(b.encode())<=65536,'RECORD')
+                  out[cid]=[u,v,hashlib.sha256(b.encode()).hexdigest()]
+              return out
+          def observe(read,env,event):
+              scope(env,event); a=snapshot(read); b=snapshot(read)
+              need(a==b,'UNSTABLE')
+              h=hashlib.sha256(json.dumps(a,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+              return {'state':'OBSERVED','scope':'LAB_ONLY','authority':'NONE','dispatch':False,'count':len(a),'snapshot_sha256':h,'gets':4}
+          def main():
+              t=time.monotonic();start=datetime.now(timezone.utc).isoformat()
+              try:
+                  with open(os.environ['GITHUB_EVENT_PATH'],encoding='utf-8') as f: event=json.load(f)
+                  result=observe(lambda p:get(p,os.environ.get('ZERO_TOKEN','')),os.environ,event);rc=0
+              except Block as e: result={'state':'BLOCKED','reason':str(e),'authority':'NONE','dispatch':False};rc=1
+              except Exception: result={'state':'BLOCKED','reason':'READ_OR_SCHEMA_ERROR','authority':'NONE','dispatch':False};rc=1
+              result.update(started_utc=start,elapsed_ms=round((time.monotonic()-t)*1000))
+              print(json.dumps(result,sort_keys=True));return rc
+          if __name__=='__main__':sys.exit(main())
+          PYTHON
