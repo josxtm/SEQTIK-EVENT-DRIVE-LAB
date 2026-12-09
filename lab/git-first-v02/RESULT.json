@@ -1,0 +1,125 @@
+{
+  "schema": "zero-git-first-lab-v02-audit",
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "engineBlob": "b67234a535c17f3567c1372818cc2286615f4cdd",
+  "baseBlob": "6b8211ab6a4442af221c1475c296cc9102e98b92",
+  "counts": {
+    "engineRegressions": 93,
+    "originalV01Retested": 18,
+    "adaptedV02": 18,
+    "newControls": 7
+  },
+  "adapted": [
+    {
+      "name": "initialize explicitly",
+      "pass": true
+    },
+    {
+      "name": "advance actual engine prefix",
+      "pass": true
+    },
+    {
+      "name": "same source no revision",
+      "pass": true
+    },
+    {
+      "name": "rollback source rejected",
+      "pass": true
+    },
+    {
+      "name": "stale floor rejected",
+      "pass": true
+    },
+    {
+      "name": "missing current blocked",
+      "pass": true
+    },
+    {
+      "name": "no reinitialize",
+      "pass": true
+    },
+    {
+      "name": "changed body blocked",
+      "pass": true
+    },
+    {
+      "name": "missing earlier record blocked",
+      "pass": true
+    },
+    {
+      "name": "unstable snapshot blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete blocked",
+      "pass": true
+    },
+    {
+      "name": "production blocked",
+      "pass": true
+    },
+    {
+      "name": "tampered digest blocked",
+      "pass": true
+    },
+    {
+      "name": "self-rehashed altered payload rejected",
+      "pass": true
+    },
+    {
+      "name": "same source reordered",
+      "pass": true
+    },
+    {
+      "name": "plan changed requires review",
+      "pass": true
+    },
+    {
+      "name": "known joint rollback risk",
+      "pass": true
+    },
+    {
+      "name": "all outputs inert",
+      "pass": true
+    }
+  ],
+  "newTests": [
+    {
+      "name": "unknown outer key rejected even if rehashed",
+      "pass": true
+    },
+    {
+      "name": "unexpected floor key rejected",
+      "pass": true
+    },
+    {
+      "name": "count missing fails closed",
+      "pass": true
+    },
+    {
+      "name": "missing tail with separately supplied count detected",
+      "pass": true
+    },
+    {
+      "name": "invalid count rejected",
+      "pass": true
+    },
+    {
+      "name": "known forged-floor limitation remains",
+      "pass": true
+    },
+    {
+      "name": "known false-count limitation remains",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Expected record count is an externally supplied assertion. No authenticated count or pagination adapter implemented; a false count can still conceal omitted events.",
+    "Strict envelope keys remove accidental schema ambiguity, not forged ancestry when floor is fabricated.",
+    "Two tests intentionally reproduce unresolved limitations, not successful defenses.",
+    "No automatic GitHub writer, concurrency control, label writes, dispatch, or production usage.",
+    "Existing v0.1 snapshots and code remain untouched. State envelope schema unchanged; v0.2 adds input validation only."
+  ]
+}
