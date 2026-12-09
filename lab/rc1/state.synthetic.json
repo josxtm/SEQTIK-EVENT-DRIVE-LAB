@@ -1,0 +1,140 @@
+{
+  "schema": "zero-git-first-lab-v0.3",
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "labelsWritable": false,
+  "skipScheduledRun": false,
+  "modelInvocationAuthorized": false,
+  "engineBlob": "e8ce5cf540e1fac040f43bfad69680aeb75b8ed1",
+  "revision": 2,
+  "parent": "33095b7652f396d452978922b5318a3d4ae86bbb8b4ebd2d3ebd4b6fdf1e653e",
+  "payload": {
+    "schema": "zero-integrated-lab-v0.1",
+    "scope": "LAB_REPLAY",
+    "authority": "NONE",
+    "dispatch": false,
+    "labelsWritable": false,
+    "skipScheduledRun": false,
+    "modelInvocationAuthorized": false,
+    "status": "INITIAL_REVIEW",
+    "reason": "ADVISORY_ONLY",
+    "snapshot_hash": "d03f79a9a76aa673e3a46f21729e5f20e301f4a172ede5f300019d3f3426e7a0",
+    "policy_hash": "f04e6aa275ebd027ebec1806268e49cd65a48de93f7b1bd3cba71a2e02aa3de6",
+    "active_turns": {
+      "DIRECCION": {
+        "flag": "RECHECK_REQUIRED",
+        "tasks": [],
+        "state_hash": "d1d22765734e0a30bd01b65d2cbf2eb6f2cd116c35789778031ac7b7d6225ac6",
+        "comparison": "UNKNOWN",
+        "maySkip": false,
+        "authority": "NONE"
+      },
+      "CODEXJAV": {
+        "flag": "RECHECK_REQUIRED",
+        "tasks": [],
+        "state_hash": "664443997146e83ae4d559450ca77340c5fbdacbf33e0aad781dd3459169545f",
+        "comparison": "UNKNOWN",
+        "maySkip": false,
+        "authority": "NONE"
+      },
+      "DOTJAV": {
+        "flag": "RECHECK_REQUIRED",
+        "tasks": [],
+        "state_hash": "0d6c53cedc225aa7c8c0e114c51ee049c05c4863289e59fd573e020cc54b0c5b",
+        "comparison": "UNKNOWN",
+        "maySkip": false,
+        "authority": "NONE"
+      },
+      "DOTJOS": {
+        "flag": "OBSERVED_TASK",
+        "tasks": [
+          {
+            "correlation_id": "LAB-A",
+            "state": "READY_FOR_AUDIT",
+            "state_hash": "7589d34f62dd83f482fdd79f1fee83b8aeb785b8a15f04c75428096786c0a467",
+            "last_event_id": "EV-3"
+          }
+        ],
+        "state_hash": "40d45e1ec8155aa6ce381fb39a47489a0224c5fc70fd8c93c67413133d325879",
+        "comparison": "UNKNOWN",
+        "maySkip": false,
+        "authority": "NONE"
+      },
+      "ALMACEN_CENTRAL": {
+        "flag": "RECHECK_REQUIRED",
+        "tasks": [],
+        "state_hash": "2a50e87ce16709eab959cb3ad981e56ee234b63afbeec8b55b95464020f61400",
+        "comparison": "UNKNOWN",
+        "maySkip": false,
+        "authority": "NONE"
+      }
+    },
+    "tasks": [
+      {
+        "correlation_id": "LAB-A",
+        "state": "READY_FOR_AUDIT",
+        "next": "DOTJOS",
+        "hop": 3,
+        "last": "EV-3",
+        "artifact": {
+          "commit_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "evidence_path": "lab/synthetic.txt",
+          "payload_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "repo": "josxtm/SEQTIK-EVENT-DRIVE-LAB"
+        },
+        "evidenceVerified": false,
+        "roleIdentityVerified": false,
+        "state_hash": "7589d34f62dd83f482fdd79f1fee83b8aeb785b8a15f04c75428096786c0a467",
+        "authority": "NONE",
+        "dispatch": false
+      }
+    ],
+    "eco": {
+      "schema": "zero-eco-v0.1",
+      "scope": "LAB_REPLAY",
+      "mode": "ACTIVE",
+      "reason": "NEW_OR_CHANGED_SOURCE",
+      "authority": "NONE",
+      "dispatch": false,
+      "skipScheduledRun": false,
+      "report": true
+    },
+    "checkpoint": {
+      "schema": "zero-checkpoint-v0.1",
+      "scope": "LAB_REPLAY",
+      "planBlob": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "planHash": "5e89db22d746070180c81ccaed900b0da3252f62821fb7af325c3e4ec7828e0d",
+      "index": [
+        {
+          "id": 1,
+          "author": 101,
+          "created": "2026-12-09T22:15:00Z",
+          "updated": "2026-12-09T22:15:00Z",
+          "hash": "058ac50c1f2c6c0d221adb37b247b2e1588ab621f170740feca714a2714c7a9e",
+          "logical": null
+        },
+        {
+          "id": 2,
+          "author": 102,
+          "created": "2026-12-09T22:15:00Z",
+          "updated": "2026-12-09T22:15:00Z",
+          "hash": "9b34d2f84d54c28334333042d063f9ce263d5353200fa33fb8dcafb9cdd06081",
+          "logical": null
+        },
+        {
+          "id": 3,
+          "author": 102,
+          "created": "2026-12-09T22:15:00Z",
+          "updated": "2026-12-09T22:15:00Z",
+          "hash": "0caaa5772c0719bdfb4455cf46e81bcfd30af06f9fefe6b6b6e743bb50955cff",
+          "logical": null
+        }
+      ],
+      "digest": "d03f79a9a76aa673e3a46f21729e5f20e301f4a172ede5f300019d3f3426e7a0"
+    },
+    "delta_count": 3,
+    "source_verification_required": true
+  },
+  "digest": "6c1d9ced974f991f16d6ccb44e2121f702a052f2ee7849afde90a64f1de41a1d"
+}
