@@ -1,0 +1,174 @@
+{
+  "tests": [
+    {
+      "name": "verified no work",
+      "expected": "ECO_CANDIDATE",
+      "actual": "ECO_CANDIDATE",
+      "pass": true
+    },
+    {
+      "name": "no checks",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "new source",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "changed source inconsistent",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "review required",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "collision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "production",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "authority",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "dispatch",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "critical",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "uncertain write",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "invalid state",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing sourceFresh",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing paginationVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing planVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing roleDependenciesVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing evidenceVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing priorReviewsReconciled",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noWorkDue",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUnresolvedDecision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUncertainWrite",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noActiveConflict",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    }
+  ],
+  "replay": {
+    "source": "lab/state-v01/REPLAY-RESULT.json",
+    "deltaDecision": {
+      "schema": "zero-eco-v0.1",
+      "scope": "LAB_REPLAY",
+      "mode": "ACTIVE",
+      "reason": "NEW_OR_CHANGED_SOURCE",
+      "authority": "NONE",
+      "dispatch": false,
+      "skipScheduledRun": false,
+      "report": true
+    },
+    "unchangedDecision": {
+      "schema": "zero-eco-v0.1",
+      "scope": "LAB_REPLAY",
+      "mode": "ACTIVE",
+      "reason": "REQUIRED_CHECKS_NOT_ESTABLISHED",
+      "authority": "NONE",
+      "dispatch": false,
+      "skipScheduledRun": false,
+      "report": true
+    },
+    "method": "projection of recorded status and delta count; checks deliberately not asserted"
+  },
+  "limitations": [
+    "ECO_CANDIDATE is an advisory result on synthetic independently supplied booleans; not evidence of actual no-work status.",
+    "No task activation, suppression, schedule change or production write.",
+    "The full source is still read by the offline observer. Data reduction is for a downstream advisory input, not measured token savings.",
+    "Previous cursor is self-hashed, not externally authenticated. Pagination completeness is not independently established.",
+    "Task identifiers in historical records can remain null; full evidence and exact task applicability require verification.",
+    "No persistent transactional state, or actual agent-side consumption, verified."
+  ]
+}
