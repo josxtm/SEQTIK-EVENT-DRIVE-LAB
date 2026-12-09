@@ -1,0 +1,611 @@
+{
+  "schema": "zero-git-first-v03-results",
+  "scope": "LAB_REPLAY",
+  "authority": "NONE",
+  "dispatch": false,
+  "engine": {
+    "commit": "451844b26040e3da110f92d9de70a4b2ff2490ca",
+    "blob": "e8ce5cf540e1fac040f43bfad69680aeb75b8ed1"
+  },
+  "gitFirst": {
+    "commit": "09dc4585889d0724a67273b90e8487e42424baba",
+    "blob": "213d533d01762bf1f0475732aa13f88f876a5045"
+  },
+  "counts": {
+    "engineRegressions": 93,
+    "engineAudit": 13,
+    "gitFirst": 25,
+    "migration": 3,
+    "total": 134
+  },
+  "tests": [
+    {
+      "name": "initial observation",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "unchanged",
+      "pass": true
+    },
+    {
+      "name": "added ref",
+      "pass": true
+    },
+    {
+      "name": "ordering",
+      "pass": true
+    },
+    {
+      "name": "edit same timestamp",
+      "pass": true
+    },
+    {
+      "name": "unstable",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "wrong scope",
+      "pass": true
+    },
+    {
+      "name": "incomplete",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "logical collision",
+      "pass": true
+    },
+    {
+      "name": "actor regression",
+      "pass": true
+    },
+    {
+      "name": "unrecognized author observation",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "pass": true
+    },
+    {
+      "name": "corrupt cursor",
+      "pass": true
+    },
+    {
+      "name": "unknown message",
+      "pass": true
+    },
+    {
+      "name": "timestamp rollback",
+      "pass": true
+    },
+    {
+      "name": "verified no work",
+      "expected": "ECO_CANDIDATE",
+      "actual": "ECO_CANDIDATE",
+      "pass": true
+    },
+    {
+      "name": "no checks",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "new source",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "changed source inconsistent",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "review required",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "collision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "production",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "authority",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "dispatch",
+      "expected": "STOP",
+      "actual": "STOP",
+      "pass": true
+    },
+    {
+      "name": "critical",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "uncertain write",
+      "expected": "CRITICAL",
+      "actual": "CRITICAL",
+      "pass": true
+    },
+    {
+      "name": "invalid state",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing sourceFresh",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing paginationVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing planVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing roleDependenciesVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing evidenceVerified",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing priorReviewsReconciled",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noWorkDue",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUnresolvedDecision",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noUncertainWrite",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "missing noActiveConflict",
+      "expected": "ACTIVE",
+      "actual": "ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "six transitions observed",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "archive not acceptance",
+      "pass": true
+    },
+    {
+      "name": "legacy not silently ignored",
+      "pass": true
+    },
+    {
+      "name": "header must begin",
+      "pass": true
+    },
+    {
+      "name": "duplicate header",
+      "pass": true
+    },
+    {
+      "name": "duplicate JSON key",
+      "pass": true
+    },
+    {
+      "name": "unknown field",
+      "pass": true
+    },
+    {
+      "name": "boolean hop",
+      "pass": true
+    },
+    {
+      "name": "abbreviated SHA",
+      "pass": true
+    },
+    {
+      "name": "path traversal",
+      "pass": true
+    },
+    {
+      "name": "wrong repo",
+      "pass": true
+    },
+    {
+      "name": "bot",
+      "pass": true
+    },
+    {
+      "name": "wrong actor",
+      "pass": true
+    },
+    {
+      "name": "edited",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "exact event replay",
+      "pass": true
+    },
+    {
+      "name": "same id altered content",
+      "pass": true
+    },
+    {
+      "name": "competing same hop",
+      "pass": true
+    },
+    {
+      "name": "out of turn",
+      "pass": true
+    },
+    {
+      "name": "unauthorized correlation",
+      "pass": true
+    },
+    {
+      "name": "invalid transition",
+      "pass": true
+    },
+    {
+      "name": "block observes only",
+      "pass": true
+    },
+    {
+      "name": "blocked no automatic resume",
+      "pass": true
+    },
+    {
+      "name": "passive no advance",
+      "pass": true
+    },
+    {
+      "name": "terminal",
+      "pass": true
+    },
+    {
+      "name": "parallel correlations",
+      "pass": true
+    },
+    {
+      "name": "fixed budget",
+      "pass": true
+    },
+    {
+      "name": "production scope blocked",
+      "pass": true
+    },
+    {
+      "name": "initial integrated observation",
+      "pass": true
+    },
+    {
+      "name": "delta from previous cursor",
+      "pass": true
+    },
+    {
+      "name": "former recipient must recheck",
+      "pass": true
+    },
+    {
+      "name": "same hash never suppresses run",
+      "pass": true
+    },
+    {
+      "name": "new hash invalidates previous view",
+      "pass": true
+    },
+    {
+      "name": "invalid previous hash unknown",
+      "pass": true
+    },
+    {
+      "name": "independent concurrent task flags",
+      "pass": true
+    },
+    {
+      "name": "exact repeat observation",
+      "pass": true
+    },
+    {
+      "name": "conflict clears advisory flags",
+      "pass": true
+    },
+    {
+      "name": "legacy cannot silently skip",
+      "pass": true
+    },
+    {
+      "name": "missing previous record",
+      "pass": true
+    },
+    {
+      "name": "unstable snapshots",
+      "pass": true
+    },
+    {
+      "name": "reordered input stable",
+      "pass": true
+    },
+    {
+      "name": "production scope blocked",
+      "pass": true
+    },
+    {
+      "name": "real inputs not admitted",
+      "pass": true
+    },
+    {
+      "name": "wrong scope ID blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete input blocked",
+      "pass": true
+    },
+    {
+      "name": "physical ID duplicate blocked",
+      "pass": true
+    },
+    {
+      "name": "block requires review",
+      "pass": true
+    },
+    {
+      "name": "closed still not accepted",
+      "pass": true
+    },
+    {
+      "name": "empty state not evidence of no work",
+      "pass": true
+    },
+    {
+      "name": "artifacts not verified by hashes alone",
+      "pass": true
+    },
+    {
+      "name": "no execution authority",
+      "pass": true
+    },
+    {
+      "name": "future 299s rejected",
+      "pass": true
+    },
+    {
+      "name": "future 5s accepted",
+      "pass": true
+    },
+    {
+      "name": "future 6s rejected",
+      "pass": true
+    },
+    {
+      "name": "past 300s accepted",
+      "pass": true
+    },
+    {
+      "name": "past 301s rejected",
+      "pass": true
+    },
+    {
+      "name": "offset rejected early",
+      "pass": true
+    },
+    {
+      "name": "invalid UTC rejected",
+      "pass": true
+    },
+    {
+      "name": "inverted ID chronology rejected",
+      "pass": true
+    },
+    {
+      "name": "same second uses ID order",
+      "pass": true
+    },
+    {
+      "name": "ECO assertions explicitly unverified",
+      "pass": true
+    },
+    {
+      "name": "integrated ECO remains ACTIVE",
+      "pass": true
+    },
+    {
+      "name": "unchanged valid fixture output",
+      "pass": true
+    },
+    {
+      "name": "SHA known vector",
+      "pass": true
+    },
+    {
+      "name": "initialize explicitly",
+      "pass": true
+    },
+    {
+      "name": "advance actual engine prefix",
+      "pass": true
+    },
+    {
+      "name": "same source no revision",
+      "pass": true
+    },
+    {
+      "name": "rollback source rejected",
+      "pass": true
+    },
+    {
+      "name": "stale floor rejected",
+      "pass": true
+    },
+    {
+      "name": "missing current blocked",
+      "pass": true
+    },
+    {
+      "name": "no reinitialize",
+      "pass": true
+    },
+    {
+      "name": "changed body blocked",
+      "pass": true
+    },
+    {
+      "name": "missing earlier record blocked",
+      "pass": true
+    },
+    {
+      "name": "unstable snapshot blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete blocked",
+      "pass": true
+    },
+    {
+      "name": "production blocked",
+      "pass": true
+    },
+    {
+      "name": "tampered digest blocked",
+      "pass": true
+    },
+    {
+      "name": "self-rehashed altered payload rejected",
+      "pass": true
+    },
+    {
+      "name": "same source reordered",
+      "pass": true
+    },
+    {
+      "name": "plan changed requires review",
+      "pass": true
+    },
+    {
+      "name": "known joint rollback risk",
+      "pass": true
+    },
+    {
+      "name": "all outputs inert",
+      "pass": true
+    },
+    {
+      "name": "unknown outer key rejected even if rehashed",
+      "pass": true
+    },
+    {
+      "name": "unexpected floor key rejected",
+      "pass": true
+    },
+    {
+      "name": "count missing fails closed",
+      "pass": true
+    },
+    {
+      "name": "missing tail with separately supplied count detected",
+      "pass": true
+    },
+    {
+      "name": "invalid count rejected",
+      "pass": true
+    },
+    {
+      "name": "known forged-floor limitation remains",
+      "pass": true
+    },
+    {
+      "name": "known false-count limitation remains",
+      "pass": true
+    },
+    {
+      "name": "old envelope cannot be advanced by new engine",
+      "pass": true
+    },
+    {
+      "name": "new engine cannot use old floor",
+      "pass": true
+    },
+    {
+      "name": "new state remains advisory",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "The old v0.1 remote snapshot is preserved, not migrated. New candidate is synthetic only.",
+    "Engine pin in state is an identifier, not runtime dependency authentication; trusted loader required.",
+    "Two Git-first controls intentionally reproduce forged-floor and false-count limitations, and original controls include joint rollback reproduction.",
+    "No automatic writer, external trust adapter, agent identity verification or actual agent activation."
+  ]
+}
