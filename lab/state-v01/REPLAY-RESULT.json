@@ -1,0 +1,97 @@
+{
+  "tests": [
+    {
+      "name": "initial observation",
+      "pass": true
+    },
+    {
+      "name": "no authority",
+      "pass": true
+    },
+    {
+      "name": "unchanged",
+      "pass": true
+    },
+    {
+      "name": "added ref",
+      "pass": true
+    },
+    {
+      "name": "ordering",
+      "pass": true
+    },
+    {
+      "name": "edit same timestamp",
+      "pass": true
+    },
+    {
+      "name": "unstable",
+      "pass": true
+    },
+    {
+      "name": "missing",
+      "pass": true
+    },
+    {
+      "name": "wrong scope",
+      "pass": true
+    },
+    {
+      "name": "incomplete",
+      "pass": true
+    },
+    {
+      "name": "physical duplicate",
+      "pass": true
+    },
+    {
+      "name": "logical collision",
+      "pass": true
+    },
+    {
+      "name": "actor regression",
+      "pass": true
+    },
+    {
+      "name": "unrecognized author observation",
+      "pass": true
+    },
+    {
+      "name": "plan change",
+      "pass": true
+    },
+    {
+      "name": "corrupt cursor",
+      "pass": true
+    },
+    {
+      "name": "unknown message",
+      "pass": true
+    },
+    {
+      "name": "timestamp rollback",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "count": 72,
+    "planBlob": "b2150239b154f82af0f00cd80467b42759ff769c",
+    "baselineCount": 69,
+    "rawCommentsBytes": 110990,
+    "rawPlanBytes": 35559,
+    "cursorBytes": 16208,
+    "deltaBytes": 556,
+    "unchangedBytes": 281,
+    "deltaCount": 3,
+    "reviewCount": 22,
+    "status": "DELTA_REVIEW",
+    "unchangedStatus": "UNCHANGED_RECHECK",
+    "collisions": 0
+  },
+  "notes": [
+    "Real source reads compared; completeness assertion follows connector response, not independent pagination verification.",
+    "Baseline is a retrospective prefix using same current plan, not an actual saved historical checkpoint.",
+    "No raw production bodies copied into lab; metrics only.",
+    "No token/cost estimate, no actual agent call reduction measured."
+  ]
+}
