@@ -1,0 +1,40 @@
+{
+  "schema": "zero-state-v0.1",
+  "scope": "LAB_REPLAY",
+  "status": "INITIAL_REVIEW",
+  "authority": "NONE",
+  "dispatch": false,
+  "requires_source_verification": true,
+  "planChanged": true,
+  "planBlob": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "total": 1,
+  "reviewCount": 0,
+  "collisions": [],
+  "changes": [
+    {
+      "id": 1,
+      "kind": "ADDED",
+      "role": "DIRECCION",
+      "type": "REVIEW",
+      "task": "F03-D",
+      "review": false
+    }
+  ],
+  "checkpoint": {
+    "schema": "zero-checkpoint-v0.1",
+    "scope": "LAB_REPLAY",
+    "planBlob": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "planHash": "d3b97d0d662075f1511d194f40dcca1ce295d578ea94092721e0192b58d1eaf1",
+    "index": [
+      {
+        "id": 1,
+        "author": 5718144,
+        "created": "2026-12-09T21:00:00Z",
+        "updated": "2026-12-09T21:00:00Z",
+        "hash": "44522251aabb94ed7c969044cd9636def0846843f285fd34a1077717eb519ea2",
+        "logical": "LAB-1"
+      }
+    ],
+    "digest": "7b23343fab7cdce123c422fa46e644751376ab0d1b9b9b175052a0f033247b6a"
+  }
+}
