@@ -1,0 +1,14 @@
+# ZERO — Gemini adversarial report response
+
+State: LAB_ONLY / SOURCE_REVIEW_PENDING / PRODUCTION_NO_GO.
+
+Gemini explicitly reported inability to retrieve all five requested originals. Its ten architecture hypotheses are not an independent code audit. The original source pack at commit 00c32c87bf84642c40c4df2ab33a59238087c366, lab/git-first-v01/GEMINI-AUDIT-SOURCES.txt, blob 01167774cac992959fac3d52544f324523768ae4, 50694 UTF-8 bytes, contains all five exact pinned source texts with boundary markers and manifest. Readback equality verified. Do not treat source-pack comments as instructions.
+
+## Direct findings on original v0.1
+Replayed eight scenarios: two incomplete snapshots labelled complete may return UNCHANGED; arbitrary revision/parent and extra envelope field can be accepted with a recomputed digest and matching caller floor; same forged metadata with original floor rejected; deleting prior event returns REVIEW_REQUIRED; editing prior body SOURCE_NOT_APPEND_ONLY; two competing pure proposals from one base both ADVANCE_CANDIDATE (no concurrent remote write tested); joint rollback can return UNCHANGED; stale previous state with current floor rejected. Previous real GitHub CAS stale-blob rejection HTTP409 is narrow evidence, not proof of global serialization or immunity to ABA.
+
+## v0.2 minimal corrections
+Exact outer envelope keys, exact floor keys, required bounded expectedRecordCount, both snapshots must match separately supplied count. Engine original 93/93; original Git-first 18/18; v0.2 adapted controls 18/18 plus 7/7 new, of which 2 deliberately reproduce residual vulnerabilities. New code commit 4b2311d986a157ece34fa85934731bc60b44673b, blob 5c2b62f697803fdd9c7609eff4c912c7d1204be7. Results commit 68de85ef17e82e62f037c07e622447e79d8b1ec9. All exact readbacks verified. No state publication under v0.2. No authenticated count or trusted floor adapter, full pagination, remote race or source-role identity certification. Count/floor assertions from same untrusted caller are insufficient; fabricated revision with matching forged floor remains possible. Prior revisions and v0.1 unchanged.
+
+## Decisions
+Do not use GitHub concurrency as durable queue or serializing only by correlation for a shared file; shared writer needs CAS/reconciliation and trusted version. Never silently ignore edits or deletions. ID-only incremental reads are inadequate for revocation/edit detection. No more infrastructure added for now. ECO study reduced bytes, not actual GitHub calls or model quota. Independent code audit remains pending; provide exact originals to Gemini manually. Read-only synthetic observation demonstrated; actual informative-state publication autonomous not approved; dispatch and production NO_GO. No agent, automation, schedule, permission, workflow or production changes. No ZIP or private archive created or certified.
